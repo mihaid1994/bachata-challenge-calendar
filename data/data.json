@@ -1,0 +1,1617 @@
+{
+  "challengeInfo": {
+    "title": "90-дневный план YouTube Bachata Channel",
+    "startDate": "2025-08-26",
+    "endDate": "2025-11-25",
+    "totalDays": 92,
+    "author": "Russian Bachata Challenge"
+  },
+  "phases": {
+    "1": {
+      "name": "ОСНОВЫ И НАСТРОЙКА",
+      "period": "26 августа - 25 сентября",
+      "goal": "Освоить VidIQ, базовую аналитику и систематизировать процесс",
+      "days": [1, 31]
+    },
+    "2": {
+      "name": "УГЛУБЛЕННАЯ ОПТИМИЗАЦИЯ",
+      "period": "26 сентября - 25 октября",
+      "goal": "Mastering advanced VidIQ features, competitor analysis, trend riding",
+      "days": [32, 61]
+    },
+    "3": {
+      "name": "МАСТЕРСТВО И МАСШТАБИРОВАНИЕ",
+      "period": "26 октября - 25 ноября",
+      "goal": "Advanced strategies, scaling preparation, building brand",
+      "days": [62, 92]
+    }
+  },
+  "weeks": {
+    "1": { "name": "VidIQ Setup & Базовая Аналитика", "days": [1, 7] },
+    "2": { "name": "Оптимизация контента", "days": [8, 14] },
+    "3": { "name": "Углубленная аналитика", "days": [15, 21] },
+    "4": { "name": "Подготовка первого длинного видео", "days": [22, 31] },
+    "5": { "name": "Advanced VidIQ Features", "days": [32, 38] },
+    "6": { "name": "Competitor Intelligence & Trend Riding", "days": [39, 45] },
+    "7": { "name": "Content Series & Advanced Analytics", "days": [46, 52] },
+    "8": { "name": "Подготовка второго длинного видео", "days": [53, 61] },
+    "9": { "name": "Advanced Content Strategy", "days": [62, 68] },
+    "10": { "name": "Brand Building & Community", "days": [69, 75] },
+    "11": { "name": "Advanced Production & Collaboration", "days": [76, 82] },
+    "12": { "name": "Подготовка финального длинного видео", "days": [83, 90] },
+    "13": { "name": "БОНУС Days", "days": [91, 92] }
+  },
+  "milestones": {
+    "28": {
+      "type": "long_video_release",
+      "title": "ПУБЛИКАЦИЯ первого длинного видео",
+      "description": "Первое большое видео с подведением итогов месяца"
+    },
+    "31": {
+      "type": "month_end",
+      "title": "Завершение Месяца 1",
+      "goals": [
+        "50+ Shorts",
+        "1,000+ views/day",
+        "10+ subscribers",
+        "65%+ retention",
+        "Первое 10K+ views видео"
+      ]
+    },
+    "60": {
+      "type": "long_video_release",
+      "title": "РЕЛИЗ второго длинного видео",
+      "description": "Perfect Bachata Partner: Expert Guide"
+    },
+    "61": {
+      "type": "month_end",
+      "title": "Завершение Месяца 2",
+      "goals": [
+        "100+ Shorts",
+        "5,000+ daily views",
+        "50+ subscribers",
+        "Первое viral видео (50K+)",
+        "5%+ engagement rate"
+      ]
+    },
+    "89": {
+      "type": "long_video_release",
+      "title": "MEGA LAUNCH финального видео",
+      "description": "Russian Guy Masters Bachata: 90-Day Journey"
+    },
+    "92": {
+      "type": "challenge_end",
+      "title": "Завершение 90-дневного челленджа",
+      "goals": [
+        "150+ Shorts + 3 длинных видео",
+        "10,000+ daily views",
+        "200+ subscribers",
+        "Multiple viral hits",
+        "Brand partnership opportunities",
+        "Authority status"
+      ]
+    }
+  },
+  "days": [
+    {
+      "challengeDay": 1,
+      "date": "2025-08-26",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Установить VidIQ расширение",
+        "Создать аккаунт и импортировать канал",
+        "Изучить интерфейс VidIQ 15 минут",
+        "Записать минимум 1 Short",
+        "Добавить 15 тегов к новому видео по шаблону"
+      ],
+      "focus": "VidIQ Setup",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 2,
+      "date": "2025-08-27",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Найти 3 конкурентов в нише bachata",
+        "Добавить их в Competitors Tool VidIQ",
+        "Проверить их VPH (Views Per Hour)",
+        "Записать минимум 1 Short",
+        "Скопировать 10 тегов у конкурентов"
+      ],
+      "focus": "Competitor Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 3,
+      "date": "2025-08-28",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Открыть YouTube Analytics впервые",
+        "Найти раздел When your viewers are on YouTube",
+        "Записать оптимальное время публикации",
+        "Записать минимум 1 Short",
+        "Проанализировать топ-3 своих видео по просмотрам"
+      ],
+      "focus": "Analytics Basics",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 4,
+      "date": "2025-08-29",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Изучить метрику Viewed vs Swiped Away в аналитике",
+        "Найти видео с лучшим показателем",
+        "Понять, что в нем работает",
+        "Записать минимум 1 Short",
+        "Применить найденный паттерн"
+      ],
+      "focus": "Metrics Understanding",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 5,
+      "date": "2025-08-30",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Активировать Shorts Scorecard в VidIQ",
+        "Найти 5 успешных Shorts в нише",
+        "Проанализировать их заголовки",
+        "Записать минимум 1 Short",
+        "Использовать формулу заголовка из успешных видео"
+      ],
+      "focus": "Successful Patterns",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 6,
+      "date": "2025-08-31",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Изучить YouTube Audio Library",
+        "Найти 10 bachata треков для будущих видео",
+        "Создать плейлист с музыкой",
+        "Записать минимум 1 Short",
+        "Использовать новый трек из библиотеки"
+      ],
+      "focus": "Audio Strategy",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 7,
+      "date": "2025-09-01",
+      "week": 1,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Подвести итоги недели в аналитике",
+        "Сравнить прогресс с конкурентами",
+        "Планирование на следующую неделю",
+        "Записать минимум 1 Short",
+        "Ответить на все комментарии за неделю"
+      ],
+      "focus": "Week 1 Review",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 8,
+      "date": "2025-09-02",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Освоить Keyword Inspector VidIQ",
+        "Найти 20 ключевых слов для bachata",
+        "Создать таблицу с keyword score",
+        "Записать минимум 1 Short",
+        "Добавить keywords в описание"
+      ],
+      "focus": "Keyword Research",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 9,
+      "date": "2025-09-03",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Изучить функцию Related Keywords",
+        "Найти 15 связанных запросов",
+        "Добавить в свою keyword базу",
+        "Записать минимум 1 Short",
+        "Оптимизировать описание под найденные фразы"
+      ],
+      "focus": "Related Keywords",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 10,
+      "date": "2025-09-04",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Настроить Trending Alerts на bachata и dance",
+        "Изучить trending sounds в VidIQ Music tab",
+        "Найти 5 трендовых звуков",
+        "Записать минимум 1 Short",
+        "Проверить performance через 24 часа"
+      ],
+      "focus": "Trending Content",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 11,
+      "date": "2025-09-05",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Создать первую custom thumbnail в Canva",
+        "Использовать формулу: лицо + текст + яркий фон",
+        "A/B тестировать с автообложкой",
+        "Записать минимум 1 Short",
+        "Сравнить CTR через день"
+      ],
+      "focus": "Custom Thumbnails",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 12,
+      "date": "2025-09-06",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Изучить метрики engagement rate",
+        "Рассчитать свой средний ER",
+        "Сравнить с конкурентами",
+        "Записать минимум 1 Short",
+        "Добавить CTA в конце видео"
+      ],
+      "focus": "Engagement Optimization",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 13,
+      "date": "2025-09-07",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Освоить функцию копирования тегов VidIQ",
+        "Скопировать теги у 10 успешных видео",
+        "Создать базу лучших тегов",
+        "Записать минимум 1 Short",
+        "Протестировать новую комбинацию"
+      ],
+      "focus": "Tag Optimization",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 14,
+      "date": "2025-09-08",
+      "week": 2,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Первый глубокий анализ 2 недель",
+        "Выявить лучшие и худшие видео",
+        "Найти паттерны успеха",
+        "Записать минимум 1 Short",
+        "Планирование 3-й недели"
+      ],
+      "focus": "2-Week Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 15,
+      "date": "2025-09-09",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Освоить YouTube Studio Analytics полностью",
+        "Изучить раздел Content",
+        "Найти видео, привлекающие новую аудиторию",
+        "Записать минимум 1 Short",
+        "Проанализировать источники трафика"
+      ],
+      "focus": "Deep Analytics",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 16,
+      "date": "2025-09-10",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Изучить Key moments for audience attention",
+        "Найти моменты с наименьшим drop-off",
+        "Понять, что удерживает внимание",
+        "Записать минимум 1 Short",
+        "Улучшить retention на основе данных"
+      ],
+      "focus": "Retention Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 17,
+      "date": "2025-09-11",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Освоить раздел Channels your audience watches",
+        "Найти смежные ниши для inspiration",
+        "Изучить 5 новых каналов",
+        "Записать минимум 1 Short",
+        "Добавить новые теги из смежных ниш"
+      ],
+      "focus": "Audience Expansion",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 18,
+      "date": "2025-09-12",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Первая работа с Community Tab",
+        "Создать poll о предпочтениях в музыке",
+        "Изучить engagement в Community",
+        "Записать минимум 1 Short",
+        "Ответить на все комментарии лично"
+      ],
+      "focus": "Community Building",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 19,
+      "date": "2025-09-13",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Анализ лучшего времени публикации",
+        "Сравнить performance в разное время",
+        "Найти оптимальные окна для аудитории",
+        "Записать минимум 1 Short",
+        "Отслеживать первые 2 часа после публикации"
+      ],
+      "focus": "Timing Optimization",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 20,
+      "date": "2025-09-14",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Освоить функцию Outliers VidIQ",
+        "Найти 10 неожиданно успешных Shorts",
+        "Проанализировать их общие черты",
+        "Записать минимум 1 Short",
+        "Создать checklist успешных элементов"
+      ],
+      "focus": "Outlier Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 21,
+      "date": "2025-09-15",
+      "week": 3,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Подготовка к первому длинному видео",
+        "Анализ 3 недель прогресса",
+        "Выбор лучших моментов для compilation",
+        "Записать минимум 1 Short",
+        "Планирование съемки на следующей неделе"
+      ],
+      "focus": "Long Video Prep",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 22,
+      "date": "2025-09-16",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Создание раскадровки для длинного видео",
+        "План: Intro → Progress montage → Tips section → Reflection",
+        "Записать минимум 1 Short",
+        "Подготовить 5 разных thumbnail вариантов"
+      ],
+      "focus": "Storyboarding",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 23,
+      "date": "2025-09-17",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Съемка длинного видео: часть 1",
+        "Intro + основные кадры танцев",
+        "Записать минимум 1 Short",
+        "Поработать с lighting и camera angles"
+      ],
+      "focus": "Video Production 1",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 24,
+      "date": "2025-09-18",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Съемка длинного видео: часть 2",
+        "Tutorial секция + talking head parts",
+        "Записать минимум 1 Short",
+        "Подготовить B-roll для монтажа"
+      ],
+      "focus": "Video Production 2",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 25,
+      "date": "2025-09-19",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Начать монтаж длинного видео",
+        "Создать intro sequence",
+        "Записать минимум 1 Short",
+        "Работа с color grading и transitions"
+      ],
+      "focus": "Post-Production",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 26,
+      "date": "2025-09-20",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Завершить монтаж длинного видео",
+        "Добавить subtitles на английском",
+        "Записать минимум 1 Short",
+        "Подготовить end screen и cards"
+      ],
+      "focus": "Final Edit",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 27,
+      "date": "2025-09-21",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "SEO оптимизация длинного видео",
+        "Создать compelling title и description",
+        "30+ тегов для максимального охвата",
+        "Записать минимум 1 Short",
+        "Создать custom thumbnail для длинного видео"
+      ],
+      "focus": "SEO Optimization",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 28,
+      "date": "2025-09-22",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "ПУБЛИКАЦИЯ первого длинного видео",
+        "Анализ первых 6 часов performance",
+        "Активное взаимодействие с комментариями",
+        "Записать минимум 1 Short",
+        "Cross-promotion в Community tab"
+      ],
+      "focus": "Long Video Launch",
+      "priority": "critical",
+      "milestone": true
+    },
+    {
+      "challengeDay": 29,
+      "date": "2025-09-23",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Анализ результатов длинного видео",
+        "Сравнение с ожиданиями",
+        "Планирование улучшений для следующего",
+        "Записать минимум 1 Short",
+        "Обновление стратегии на месяц 2"
+      ],
+      "focus": "Results Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 30,
+      "date": "2025-09-24",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "Подведение итогов месяца 1",
+        "Создание отчета по всем метрикам",
+        "Выявление strongest и weakest points",
+        "Записать минимум 1 Short",
+        "Установка целей на месяц 2"
+      ],
+      "focus": "Month 1 Review",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 31,
+      "date": "2025-09-25",
+      "week": 4,
+      "month": 1,
+      "phase": 1,
+      "tasks": [
+        "День планирования месяца 2",
+        "Upgrade VidIQ до Pro (если результаты хорошие)",
+        "Исследование новых features",
+        "Записать минимум 1 Short",
+        "Подготовка к advanced strategies"
+      ],
+      "focus": "Month 2 Planning",
+      "priority": "high",
+      "milestone": true
+    },
+    {
+      "challengeDay": 32,
+      "date": "2025-09-26",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Upgrade к VidIQ Pro/Boost",
+        "Изучить расширенные competitor tools",
+        "Добавить 10 конкурентов для tracking",
+        "Записать минимум 1 Short",
+        "Настроить daily competitor alerts"
+      ],
+      "focus": "VidIQ Pro Setup",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 33,
+      "date": "2025-09-27",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Освоить Bulk Processing tools",
+        "Массово обновить теги старых видео",
+        "Оптимизировать descriptions всех Shorts",
+        "Записать минимум 1 Short",
+        "Сравнить до/после metrics"
+      ],
+      "focus": "Bulk Optimization",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 34,
+      "date": "2025-09-28",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Изучить A/B Testing для thumbnails",
+        "Создать 3 варианта для одного видео",
+        "Запустить тест на лучшем видео",
+        "Записать минимум 1 Short",
+        "Проанализировать CTR differences"
+      ],
+      "focus": "A/B Testing",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 35,
+      "date": "2025-09-29",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Глубокий анализ Trending Videos по нише",
+        "Найти 20 viral bachata Shorts за месяц",
+        "Выявить общие viral patterns",
+        "Записать минимум 1 Short",
+        "Создать viral elements checklist"
+      ],
+      "focus": "Viral Pattern Analysis",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 36,
+      "date": "2025-09-30",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Освоить AI Script Writer VidIQ",
+        "Сгенерировать 10 descriptions с AI",
+        "Адаптировать под свой стиль",
+        "Записать минимум 1 Short",
+        "Сравнить performance с обычными"
+      ],
+      "focus": "AI Content Generation",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 37,
+      "date": "2025-10-01",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Изучить Advanced Analytics в VidIQ",
+        "Настроить custom reports",
+        "Tracking key metrics automatically",
+        "Записать минимум 1 Short",
+        "Автоматизировать daily monitoring"
+      ],
+      "focus": "Advanced Analytics",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 38,
+      "date": "2025-10-02",
+      "week": 5,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Первое использование VidIQ AI Coach",
+        "Получить персональные рекомендации",
+        "Применить 3 главных совета",
+        "Записать минимум 1 Short",
+        "Оценить effectiveness через неделю"
+      ],
+      "focus": "AI Coach Implementation",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 39,
+      "date": "2025-10-03",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Deep dive в competitor analysis",
+        "Найти их best performing Shorts",
+        "Reverse engineer их success factors",
+        "Записать минимум 1 Short",
+        "Создать competitor benchmark table"
+      ],
+      "focus": "Competitor Intelligence",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 40,
+      "date": "2025-10-04",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Изучить competitor posting schedules",
+        "Найти gaps в их content calendar",
+        "Планировать контент в эти gaps",
+        "Записать минимум 1 Short",
+        "Захватить незанятые keywords"
+      ],
+      "focus": "Content Gap Strategy",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 41,
+      "date": "2025-10-05",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Освоить Trending Alerts полностью",
+        "Настроить 15 keyword alerts",
+        "Реагировать на trends в первые 2 часа",
+        "Записать минимум 1 Short",
+        "Отследить early trend performance"
+      ],
+      "focus": "Trend Monitoring",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 42,
+      "date": "2025-10-06",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Анализ cross-platform trends",
+        "TikTok + Instagram для bachata content",
+        "Адаптировать viral TikTok trends для YouTube",
+        "Записать минимум 1 Short",
+        "Сравнить performance across platforms"
+      ],
+      "focus": "Cross-Platform Analysis",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 43,
+      "date": "2025-10-07",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Изучить seasonal trends в VidIQ",
+        "Найти upcoming seasonal opportunities",
+        "Планировать контент на 2 месяца вперед",
+        "Записать минимум 1 Short",
+        "Создать seasonal content calendar"
+      ],
+      "focus": "Seasonal Planning",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 44,
+      "date": "2025-10-08",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Освоить Video Feedback feature",
+        "Отправить лучший Short на review",
+        "Получить expert feedback",
+        "Записать минимум 1 Short",
+        "Улучшить weak points"
+      ],
+      "focus": "Expert Feedback",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 45,
+      "date": "2025-10-09",
+      "week": 6,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Advanced thumbnail creation",
+        "Использовать VidIQ Thumbnails v2",
+        "Создать series-consistent thumbnails",
+        "Записать минимум 1 Short",
+        "Установить visual branding standards"
+      ],
+      "focus": "Advanced Thumbnails",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 46,
+      "date": "2025-10-10",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Запуск первой content series",
+        "Russian Bachata Mistakes - 7-part series",
+        "Планирование всех 7 эпизодов",
+        "Записать минимум 1 Short",
+        "Cross-reference между эпизодами"
+      ],
+      "focus": "Content Series Launch",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 47,
+      "date": "2025-10-11",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Advanced метрики analysis",
+        "Изучить Watch Time vs View Duration",
+        "Понять difference и importance",
+        "Записать минимум 1 Short",
+        "Улучшить average view duration на 10%"
+      ],
+      "focus": "Advanced Metrics",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 48,
+      "date": "2025-10-12",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Анализ Traffic Sources подробно",
+        "Понять откуда идет лучший трафик",
+        "Оптимизировать под лучшие источники",
+        "Записать минимум 1 Short",
+        "Удвоить investment в working channels"
+      ],
+      "focus": "Traffic Source Optimization",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 49,
+      "date": "2025-10-13",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Изучить Audience Retention graphs",
+        "Найти exact момент mass drop-off",
+        "Понять что происходит в этот момент",
+        "Записать минимум 1 Short",
+        "Улучшить retention curve"
+      ],
+      "focus": "Retention Optimization",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 50,
+      "date": "2025-10-14",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Revenue Optimization (если monetized)",
+        "Изучить ad placement best practices",
+        "Оптимизировать для maximum RPM",
+        "Записать минимум 1 Short",
+        "Balance между UX и revenue"
+      ],
+      "focus": "Revenue Optimization",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 51,
+      "date": "2025-10-15",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Community Building focus",
+        "Активно engaging в других bachata каналах",
+        "Building relationships с creators",
+        "Записать минимум 1 Short",
+        "Увеличить cross-channel collaboration"
+      ],
+      "focus": "Community Building",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 52,
+      "date": "2025-10-16",
+      "week": 7,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Advanced SEO optimization",
+        "Research YouTube + Google search crossover",
+        "Оптимизировать для dual-platform discovery",
+        "Записать минимум 1 Short",
+        "Track Google search rankings для videos"
+      ],
+      "focus": "Advanced SEO",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 53,
+      "date": "2025-10-17",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Планирование второго длинного видео",
+        "Theme: How to be the Perfect Bachata Partner",
+        "Детальная раскадровка + shot list",
+        "Записать минимум 1 Short",
+        "Pre-production preparation"
+      ],
+      "focus": "Long Video 2 Planning",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 54,
+      "date": "2025-10-18",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Исследование для длинного видео",
+        "Interview 3 experienced dancers (online)",
+        "Collecting expert insights",
+        "Записать минимум 1 Short",
+        "Создать structured interview questions"
+      ],
+      "focus": "Expert Research",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 55,
+      "date": "2025-10-19",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Съемка длинного видео: interview portions",
+        "Recording expert interviews",
+        "B-roll для illustrations",
+        "Записать минимум 1 Short",
+        "Advanced camera work practice"
+      ],
+      "focus": "Interview Production",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 56,
+      "date": "2025-10-20",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Съемка длинного видео: demonstration parts",
+        "Recording partner dance examples",
+        "Multiple angle coverage",
+        "Записать минимум 1 Short",
+        "Professional videography techniques"
+      ],
+      "focus": "Demo Production",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 57,
+      "date": "2025-10-21",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Post-production начало",
+        "Editing interview segments",
+        "Color correction + audio sync",
+        "Записать минимум 1 Short",
+        "Learning advanced editing skills"
+      ],
+      "focus": "Post-Production Start",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 58,
+      "date": "2025-10-22",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Advanced editing продолжение",
+        "Graphics + text overlays",
+        "Smooth transitions между segments",
+        "Записать минимум 1 Short",
+        "Professional post-production standards"
+      ],
+      "focus": "Advanced Editing",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 59,
+      "date": "2025-10-23",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Финализация второго длинного видео",
+        "Final color grade + audio master",
+        "Export в multiple resolutions",
+        "Записать минимум 1 Short",
+        "Quality control + review process"
+      ],
+      "focus": "Video Finalization",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 60,
+      "date": "2025-10-24",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "РЕЛИЗ второго длинного видео",
+        "Perfect Bachata Partner: Expert Guide",
+        "Massive promotion campaign",
+        "Записать минимум 1 Short",
+        "Community engagement maximum"
+      ],
+      "focus": "Long Video 2 Launch",
+      "priority": "critical",
+      "milestone": true
+    },
+    {
+      "challengeDay": 61,
+      "date": "2025-10-25",
+      "week": 8,
+      "month": 2,
+      "phase": 2,
+      "tasks": [
+        "Анализ второго длинного видео performance",
+        "Сравнение с первым видео",
+        "Lessons learned + improvements",
+        "Записать минимум 1 Short",
+        "Planning для третьего видео"
+      ],
+      "focus": "Month 2 End",
+      "priority": "high",
+      "milestone": true
+    },
+    {
+      "challengeDay": 62,
+      "date": "2025-10-26",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Launch advanced content pillars",
+        "Pillar 1: Technical tutorials",
+        "Pillar 2: Cultural insights",
+        "Pillar 3: Personal journey",
+        "Записать минимум 1 Short"
+      ],
+      "focus": "Content Pillars Launch",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 63,
+      "date": "2025-10-27",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced storytelling techniques",
+        "3-act structure для Shorts",
+        "Emotional hooks + payoffs",
+        "Записать минимум 1 Short",
+        "Elevate production value"
+      ],
+      "focus": "Advanced Storytelling",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 64,
+      "date": "2025-10-28",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Guest collaboration planning",
+        "Reach out к 5 bachata influencers",
+        "Propose collaboration ideas",
+        "Записать минимум 1 Short",
+        "Building creator relationships"
+      ],
+      "focus": "Collaboration Planning",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 65,
+      "date": "2025-10-29",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced analytics interpretation",
+        "Cohort analysis для subscribers",
+        "Understanding viewer lifecycle",
+        "Записать минимум 1 Short",
+        "Data-driven content decisions"
+      ],
+      "focus": "Analytics Mastery",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 66,
+      "date": "2025-10-30",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Cross-platform optimization",
+        "Repurposing Shorts для TikTok/Instagram",
+        "Platform-specific adaptations",
+        "Записать минимум 1 Short",
+        "Maximizing content ROI"
+      ],
+      "focus": "Cross-Platform Strategy",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 67,
+      "date": "2025-10-31",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Halloween special content",
+        "Seasonal bachata content",
+        "Holiday-themed dance challenges",
+        "Записать минимум 1 Short",
+        "Capitalizing на seasonal trends"
+      ],
+      "focus": "Halloween Special",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 68,
+      "date": "2025-11-01",
+      "week": 9,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced thumbnail psychology",
+        "Color psychology + emotion triggers",
+        "Face expression optimization",
+        "Записать минимум 1 Short",
+        "A/B test emotional triggers"
+      ],
+      "focus": "Thumbnail Psychology",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 69,
+      "date": "2025-11-02",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Brand identity development",
+        "Logo + consistent color scheme",
+        "Visual identity guidelines",
+        "Записать минимум 1 Short",
+        "Professional brand presence"
+      ],
+      "focus": "Brand Development",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 70,
+      "date": "2025-11-03",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Community engagement strategy",
+        "Regular livestreams planning",
+        "Q&A sessions scheduling",
+        "Записать минимум 1 Short",
+        "Building loyal fanbase"
+      ],
+      "focus": "Community Strategy",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 71,
+      "date": "2025-11-04",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced keyword strategy",
+        "Long-tail keyword dominance",
+        "Niche-specific optimization",
+        "Записать минимум 1 Short",
+        "Cornering micro-niches"
+      ],
+      "focus": "Advanced Keywords",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 72,
+      "date": "2025-11-05",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Content repurposing mastery",
+        "1 Long video → 10 Shorts strategy",
+        "Maximum content leverage",
+        "Записать минимум 1 Short",
+        "Efficiency maximization"
+      ],
+      "focus": "Content Repurposing",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 73,
+      "date": "2025-11-06",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Monetization optimization",
+        "Multiple revenue streams",
+        "Sponsorship preparation",
+        "Записать минимум 1 Short",
+        "Professional creator transition"
+      ],
+      "focus": "Monetization Strategy",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 74,
+      "date": "2025-11-07",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced competitor intelligence",
+        "Gap analysis + opportunity mapping",
+        "Blue ocean strategy",
+        "Записать минимум 1 Short",
+        "Market positioning"
+      ],
+      "focus": "Competitive Strategy",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 75,
+      "date": "2025-11-08",
+      "week": 10,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "International expansion planning",
+        "Multi-language considerations",
+        "Global audience targeting",
+        "Записать минимум 1 Short",
+        "Scaling beyond local market"
+      ],
+      "focus": "International Expansion",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 76,
+      "date": "2025-11-09",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "First major collaboration",
+        "Recording с guest dancer/teacher",
+        "Professional collaborative content",
+        "Записать минимум 1 Short",
+        "Network expansion"
+      ],
+      "focus": "Major Collaboration",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 77,
+      "date": "2025-11-10",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced production techniques",
+        "Multiple camera setups",
+        "Professional lighting",
+        "Записать минимум 1 Short",
+        "Cinema-quality Shorts"
+      ],
+      "focus": "Production Mastery",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 78,
+      "date": "2025-11-11",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Audience segmentation analysis",
+        "Understanding different viewer types",
+        "Targeted content creation",
+        "Записать минимум 1 Short",
+        "Personalized audience approach"
+      ],
+      "focus": "Audience Segmentation",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 79,
+      "date": "2025-11-12",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced retention optimization",
+        "Micro-optimizations для watch time",
+        "Frame-by-frame optimization",
+        "Записать минимум 1 Short",
+        "Maximizing algorithm favor"
+      ],
+      "focus": "Retention Mastery",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 80,
+      "date": "2025-11-13",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Content calendar automation",
+        "Advanced planning tools",
+        "Batch content creation",
+        "Записать минимум 1 Short",
+        "Scaling content output"
+      ],
+      "focus": "Content Automation",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 81,
+      "date": "2025-11-14",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced analytics dashboard",
+        "Custom metrics tracking",
+        "Performance forecasting",
+        "Записать минимум 1 Short",
+        "Professional analytics approach"
+      ],
+      "focus": "Analytics Dashboard",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 82,
+      "date": "2025-11-15",
+      "week": 11,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Trend prediction mastery",
+        "Early trend identification",
+        "Proactive content planning",
+        "Записать минимум 1 Short",
+        "Staying ahead of curve"
+      ],
+      "focus": "Trend Prediction",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 83,
+      "date": "2025-11-16",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Финальное длинное видео planning",
+        "3 Months Transformation + Advanced Tips",
+        "Comprehensive progress documentation",
+        "Записать минимум 1 Short",
+        "Epic conclusion preparation"
+      ],
+      "focus": "Final Video Planning",
+      "priority": "critical"
+    },
+    {
+      "challengeDay": 84,
+      "date": "2025-11-17",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Massive content preparation",
+        "Before/after footage compilation",
+        "Skill progression documentation",
+        "Записать минимум 1 Short",
+        "Building anticipation"
+      ],
+      "focus": "Content Compilation",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 85,
+      "date": "2025-11-18",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Advanced cinematography",
+        "Professional video production",
+        "Multiple shooting locations",
+        "Записать минимум 1 Short",
+        "Movie-quality production"
+      ],
+      "focus": "Cinematography Mastery",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 86,
+      "date": "2025-11-19",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Expert interviews round 2",
+        "Advanced dancer perspectives",
+        "Professional insights gathering",
+        "Записать минимум 1 Short",
+        "Authority building content"
+      ],
+      "focus": "Expert Interviews",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 87,
+      "date": "2025-11-20",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Professional editing mastery",
+        "Advanced post-production",
+        "Hollywood-level quality",
+        "Записать минимум 1 Short",
+        "Professional standards"
+      ],
+      "focus": "Editing Mastery",
+      "priority": "high"
+    },
+    {
+      "challengeDay": 88,
+      "date": "2025-11-21",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Final video optimization",
+        "SEO maximization",
+        "Launch strategy preparation",
+        "Записать минимум 1 Short",
+        "Maximum visibility preparation"
+      ],
+      "focus": "Launch Preparation",
+      "priority": "critical"
+    },
+    {
+      "challengeDay": 89,
+      "date": "2025-11-22",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "MEGA LAUNCH финального видео",
+        "Russian Guy Masters Bachata: 90-Day Journey",
+        "Coordinated promotion campaign",
+        "Записать минимум 1 Short",
+        "Achievement milestone"
+      ],
+      "focus": "Final Video Launch",
+      "priority": "critical",
+      "milestone": true
+    },
+    {
+      "challengeDay": 90,
+      "date": "2025-11-23",
+      "week": 12,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "90-day journey analysis",
+        "Complete performance review",
+        "Success metrics evaluation",
+        "Записать минимум 1 Short",
+        "Journey completion celebration"
+      ],
+      "focus": "Challenge Completion",
+      "priority": "critical",
+      "milestone": true
+    },
+    {
+      "challengeDay": 91,
+      "date": "2025-11-24",
+      "week": 13,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Future planning session",
+        "Next 90-day strategy",
+        "Scaling preparation",
+        "Записать минимум 1 Short",
+        "Continuous growth mindset"
+      ],
+      "focus": "Future Planning",
+      "priority": "medium"
+    },
+    {
+      "challengeDay": 92,
+      "date": "2025-11-25",
+      "week": 13,
+      "month": 3,
+      "phase": 3,
+      "tasks": [
+        "Celebration & reflection",
+        "Achievement acknowledgment",
+        "Community appreciation",
+        "Записать минимум 1 Short",
+        "Gratitude + forward vision"
+      ],
+      "focus": "Celebration & Reflection",
+      "priority": "low",
+      "milestone": true
+    }
+  ],
+  "monthlyGoals": {
+    "1": {
+      "shorts": "50+",
+      "dailyViews": "1,000+",
+      "subscribers": "10+",
+      "retention": "65%+",
+      "milestone": "Первое 10K+ views видео"
+    },
+    "2": {
+      "shorts": "100+ total",
+      "dailyViews": "5,000+",
+      "subscribers": "50+",
+      "viral": "Первое viral видео (50K+)",
+      "engagement": "5%+ stable engagement rate"
+    },
+    "3": {
+      "content": "150+ Shorts + 3 длинных видео",
+      "dailyViews": "10,000+",
+      "subscribers": "200+",
+      "viral": "Multiple viral hits",
+      "business": "Brand partnership opportunities",
+      "status": "Authority status в Russian learning bachata"
+    }
+  },
+  "keyMetrics": {
+    "daily": [
+      "Views per video (последние 3 видео)",
+      "Viewed vs Swiped Away %",
+      "Comments + responses time",
+      "Trending position (если попал)"
+    ],
+    "weekly": [
+      "Average View Duration",
+      "CTR (Click Through Rate)",
+      "Subscriber growth rate",
+      "Engagement rate (likes+comments/views)",
+      "Top performing video analysis"
+    ],
+    "monthly": [
+      "Total watch time growth",
+      "Audience retention improvement",
+      "VPH (Views Per Hour) прогресс",
+      "Revenue (если monetized)",
+      "Brand recognition metrics"
+    ]
+  }
+}
